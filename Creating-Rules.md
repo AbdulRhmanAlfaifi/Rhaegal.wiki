@@ -6,7 +6,7 @@ In this section we will learn how to create Rhaegal rule. There is two type of R
   * A private rule that select the EID `7045` with the service name contains remote execution service name such as `PSEXESVC` in the `system` log.
   * A public rule that trigger only if the above rule are triggered with in `X` milliseconds.
 
-You papabile can see the potential of using the private rule, However nothing perfect. The private rules takes considerably more time to process that the public rules, So I will recommend use private rule if you can not accomplish what you want with the public rules or you do not care about the time the rule takes :)
+You probably can see the potential of using the private rule, However nothing perfect. The private rules takes considerably more time to process that the public rules, So I will recommend use private rule if you can not accomplish what you want with the public rules or you do not care about the time the rule takes :)
 
 
 
@@ -42,10 +42,10 @@ The rule consists of two main parts:
     * reference:  This field contains reference about the rule such as a URL for an article that shows more info about what you are trying to detect. 
     * creationDate: The data of the rule creation.
     * score: an integer representing the severity of the rule. This should be a number from `0` to `100`
-    * description: A text descripting what you trying to detect.
+    * description: A text describing what you trying to detect.
   * Channel: This field is required. This is the name of the log you what to search in. For this example I am looking for the EID `4624` which is in the `Security.evtx` log.
-  * include: This field is a list of fidelis that will get searched on each record. Each field inside this field could be a single value or a list of values.
-  * exclude: This field is a list of fidelis that will get excluded from the search. Each field inside this field could be a single value or a list of values.
+  * include: This field is a list of field that will get searched on each record. Each field inside this field could be a single value or a list of values.
+  * exclude: This field is a list of field that will get excluded from the search. Each field inside this field could be a single value or a list of values.
 
 ## Public Rule Example
 
@@ -243,7 +243,7 @@ private PsExecSeriveInstalled
 }
 ```
 
-You can see that there are three rules, two of them are private rules and the last one is a public rule that call the private rules. You can see that the private rule schema is identical to the public rules above, However the public rule that wraps the private rules is a little deferent. The following is an explanation for each rule:
+You can see that there are three rules, two of them are private rules and the last one is a public rule that call the private rules. You can see that the private rule schema is identical to the public rules above, However the public rule that wraps the private rules is a little different. The following is an explanation for each rule:
 
 *  LoginType3 : Is the rule responsible to detect the login type 3 in the `Security` log.
 * PsExecSeriveInstalled : is responsible to detect the service install call `PSEXESVC` in the `System` log
