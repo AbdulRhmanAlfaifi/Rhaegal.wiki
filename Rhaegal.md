@@ -10,7 +10,7 @@ Rhaegal is a tool written in Python 3  used to scan Windows Event Logs for suspi
 
    `git clone <REPO_URL>`
 
-   Then execute the following command to download the dependences :
+   Then execute the following command to download the dependencies :
 
    `pip install -r requirments.txt`
 
@@ -33,11 +33,11 @@ After the installation of Rhaegal navigate to it's directory then execute `rhaeg
 usage: rhaegal.py [-h] [-l LOG] [-lp LOGSPATH] [-r RULE] [-rp RULESPATH]
                   [--headers] [-v] [--processes PROCESSES]
 
-Rhaegal, Windows Event Logs Processig and Detection Tool
+Rhaegal, Windows Event Logs Processing and Detection Tool
 
 optional arguments:
   -h, --help            show this help message and exit
-  -l LOG, --log LOG     The log you want to run the rules aginst
+  -l LOG, --log LOG     The log you want to run the rules against
   -lp LOGSPATH, --logsPath LOGSPATH
                         A path that contains Windows Event Logs files (EVTX)
                         to run the rules aginst
