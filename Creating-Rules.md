@@ -1,5 +1,3 @@
-# Creating Rules
-
 In this section we will learn how to create Rhaegal rule. There is two type of Rhaegal rules:
 
 * Public Rule : This is a basic rule that search is for basic search in each record in the Windows Event Log. For example searching for the EventID (EID) `4624` in the `Security` channel with the login type `9`.
