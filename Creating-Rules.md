@@ -47,7 +47,7 @@ The rule consists of two main parts:
   * include: This field is a list of fidelis that will get searched on each record. Each field inside this field could be a single value or a list of values.
   * exclude: This field is a list of fidelis that will get excluded from the search. Each field inside this field could be a single value or a list of values.
 
-# Public Rule Example
+## Public Rule Example
 
 In this section we will be writing a Rhaegal public rule to detect PowerShell encoded command. The following is an example of malicious activities that was logged in the `Windows PowerShell` log file:
 
@@ -119,7 +119,7 @@ here is the results:
 
 It worked ! Noice. Now let's go to the private rules.
 
-# Private Rule Example
+## Private Rule Example
 
 This this section I will make a private rules that get triggered by a public rule. Basically a private rule is useless until it gets called by a public rule. In This example we will write rules to detect the remote execution `PsExec` . Here is two event that gets logged in relatively the same time on the destination system. This one is from the security log:
 
