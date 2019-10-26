@@ -1,5 +1,3 @@
-# How Rhaegal Extracts The Events Fields ?
-
 Rhaegal parses all events to dictionary. Let's take the following event as an example:
 
 ```xml
